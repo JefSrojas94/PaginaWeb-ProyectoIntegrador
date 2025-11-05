@@ -1,0 +1,15 @@
+@import "tailwindcss";
+/*.color1 {color: #ff0fc0;}
+.color2 {color: #ff6a47;}
+.color3 {color: #ffef3f;}
+.color4 {color: #fffcc1;}
+.color5 {color: #f4fcf4;}*/
+@theme {
+  /* --color-*: initial;  */
+  --color-primary:#4cae4f;
+  --color-secondary:#80c684;
+  --color-third:#a4d5a6;
+  --color-accent:#c7e5c8;
+  --color-wte:#eaf6eb;
+  --color-blk:#000000;
+}
